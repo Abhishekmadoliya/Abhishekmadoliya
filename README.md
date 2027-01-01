@@ -125,8 +125,9 @@ Active contributor to a self-hosted, open-source business suite (**openCRM**, **
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishekmadoliya&show_icons=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=3FB950&border_color=30363D&include_all_commits=true&count_private=true&cache_seconds=86400" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishekmadoliya&layout=compact&theme=transparent&title_color=58A6FF&text_color=8B949E&border_color=30363D&langs_count=8&cache_seconds=86400" alt="Top Languages" />
+<div align="center">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abhishekmadoliya&theme=github_dark" alt="GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abhishekmadoliya&theme=github_dark" alt="Top Languages" />
 </div>
 
 <div align="center">
