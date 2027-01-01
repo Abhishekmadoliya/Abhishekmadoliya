@@ -125,7 +125,6 @@ Active contributor to a self-hosted, open-source business suite (**openCRM**, **
 ### 📊 GitHub Analytics
 
 <div align="center">
-<div align="center">
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abhishekmadoliya&theme=github_dark" alt="GitHub Stats" />
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abhishekmadoliya&theme=github_dark" alt="Top Languages" />
 </div>
@@ -137,8 +136,13 @@ Active contributor to a self-hosted, open-source business suite (**openCRM**, **
 <br/>
 
 <div align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abhishekmadoliya&theme=github_dark" alt="GitHub Stats" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abhishekmadoliya&theme=github_dark" alt="Top Languages" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhishekmadoliya&bg_color=0D1117&color=8B949E&line=3FB950&point=58A6FF&area=true&area_color=3FB950&hide_border=false&custom_title=Contribution%20Activity" width="96%" alt="Activity Graph"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Abhishekmadoliya/Abhishekmadoliya/output/github-contribution-grid-snake.svg" width="96%" alt="Contribution Snake"/>
 </div>
 
 ---
