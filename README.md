@@ -141,9 +141,17 @@ Active contributor to a self-hosted, open-source business suite (**openCRM**, **
 
 <br/>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Abhishekmadoliya/Abhishekmadoliya/output/github-contribution-grid-snake.svg" width="96%" alt="Contribution Snake"/>
-</div>
+### 🧠 How I Architect AI Systems
+
+```mermaid
+flowchart LR
+    U[Client / WebRTC] -->|Audio Stream| STT[Deepgram Nova-3 STT + VAD]
+    STT -->|Transcript| AG[Multi-Agent / LangChain Core]
+    AG <-->|Vector Search| DB[(MongoDB Atlas / Qdrant)]
+    AG -->|Async Jobs| Q[Redis + BullMQ Workers]
+    AG -->|Response| TTS[Cloudflare Workers AI TTS]
+    TTS -->|Low-Latency Audio| U
+```
 
 ---
 
